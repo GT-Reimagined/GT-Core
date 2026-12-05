@@ -115,7 +115,7 @@ object GTCoreSlotTypes {
                             index
                         )
                     }
-                    ModularSlot(slots.getOrDefault(type, EmptyHandler.INSTANCE), index)
+                    ModularSlot(slots.getOrDefault(type, EmptyHandler.INSTANCE) as IItemHandlerModifiable, index)
                 }
             b.allowExternalInput = false
             b.overlay = GTCoreGuiTextures.CRAFTING_OUTPUT_SLOT_OVERLAY
